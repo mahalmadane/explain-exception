@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+setup.py
+whyerror/__init__.py
+whyerror/core.py
+whyerror_exceplainer.egg-info/PKG-INFO
+whyerror_exceplainer.egg-info/SOURCES.txt
+whyerror_exceplainer.egg-info/dependency_links.txt
+whyerror_exceplainer.egg-info/top_level.txt

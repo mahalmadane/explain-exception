@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+setup.py
+explain_exception/__init__.py
+explain_exception/core.py
+explain_exception.egg-info/PKG-INFO
+explain_exception.egg-info/SOURCES.txt
+explain_exception.egg-info/dependency_links.txt
+explain_exception.egg-info/top_level.txt
+tests/tests_whyerror.py
